@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "ESNext",
+    "outDir": "./",
+    "strict": true,
+    "esModuleInterop": true
+  }
+}
